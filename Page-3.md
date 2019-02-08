@@ -13,4 +13,5 @@ used to write files at the bottom there is ^ followed by a letter ex. X this sym
 
 
 
-### 
+### shutdown
+Can be used with -r (reboot) or -h (helt) to either restart or trurn of you device.
